@@ -1,0 +1,132 @@
+{
+    "format":  1,
+    "hash":  "00155a8c82a192d7578a0a1b597f72e81c04486335322462661d3a563743f4a1",
+    "modsHash":  "0cb23f81fd60b5cebf92357ba4796fb3e276b4e9575b9a151f6483998b164908",
+    "skinsHash":  "b00d50e70c1037d9f4d17331c4bb312834e5ca989afe9bf3eafcc750bdb99d28",
+    "version":  "3.0.0-alpha.34",
+    "minecraft":  "1.20.1",
+    "forge":  "47.4.13",
+    "created":  "2026-12-29T00:07:11Z",
+    "files":  [
+                  {
+                      "path":  "mods/ashvehicle-1.20.1-4.6-8.9.jar",
+                      "size":  18695193,
+                      "sha256":  "8d2c84729e891c0f77620c7e38f11f36e5a423aa6d8c42e12839461ba30e9e7f",
+                      "url":  "https://cdn.modrinth.com/data/j7CRHkQ6/versions/6aRMLtaH/ashvehicle-1.20.1-4.6-8.9.jar"
+                  },
+                  {
+                      "path":  "mods/create-1.20.1-6.0.8.jar",
+                      "size":  19170905,
+                      "sha256":  "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+                      "url":  "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+                  },
+                  {
+                      "path":  "mods/curios-forge-5.14.1+1.20.1.jar",
+                      "size":  398066,
+                      "sha256":  "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+                      "url":  "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/fcp-1.2.0.jar",
+                      "size":  56059595,
+                      "sha256":  "03c3d37d822f96184024622ac751d6606c060c3b9e3e94ca696e73efe5117e4f",
+                      "url":  "https://cdn.modrinth.com/data/TnzHcrvV/versions/tnRMzgLK/fcp-1.2.0.jar"
+                  },
+                  {
+                      "path":  "mods/ferritecore-6.0.1-forge.jar",
+                      "size":  123034,
+                      "sha256":  "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+                      "url":  "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+                  },
+                  {
+                      "path":  "mods/geckolib-forge-1.20.1-4.8.4.jar",
+                      "size":  1038209,
+                      "sha256":  "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+                      "url":  "files/geckolib-forge-1.20.1-4.8.4.c04abba4.jar"
+                  },
+                  {
+                      "path":  "mods/jei-1.20.1-forge-15.75.0.244.jar",
+                      "size":  6629966,
+                      "sha256":  "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+                      "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+                  },
+                  {
+                      "path":  "mods/kotlinforforge-4.12.0-all.jar",
+                      "size":  7442998,
+                      "sha256":  "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+                      "url":  "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
+                  },
+                  {
+                      "path":  "mods/lrarmor-1.20.1-0.1.4.4.jar",
+                      "size":  887220,
+                      "sha256":  "cae5f556c1722de1b1cc3ff112eef9cd6054fdc16e77d879eaabadb6bf0a1670",
+                      "url":  "https://cdn.modrinth.com/data/iSupMfXz/versions/ATTGMqiB/lrarmor-1.20.1-0.1.4.4.jar"
+                  },
+                  {
+                      "path":  "mods/lrtactical-1.20.1-0.4.1.jar",
+                      "size":  5439652,
+                      "sha256":  "42f3b2f5a4194baa10ce76720b5770290a64105634f0dcd9182fc0ef33800e6e",
+                      "url":  "https://cdn.modrinth.com/data/AiwNM9O0/versions/McZNhhZ1/lrtactical-1.20.1-0.4.1.jar"
+                  },
+                  {
+                      "path":  "mods/mezz_config-1.20.1-forge-0.7.6.jar",
+                      "size":  386918,
+                      "sha256":  "672d61c88330b11a1372061cec947bd2a28237e0a6acab1255d44659bc3f79c1",
+                      "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/Jwr2EwNV/mezz_config-1.20.1-forge-0.7.6.jar"
+                  },
+                  {
+                      "path":  "mods/sbw_ew_addon-1.1.1+1.20.1.jar",
+                      "size":  1875699,
+                      "sha256":  "a2256e28036beea119c9eaa38349963525432301dde1f03742fdaac5265b7d9f",
+                      "url":  "https://cdn.modrinth.com/data/LXGHZvhO/versions/SQBh4mVH/sbw_ew_addon-1.1.1%2B1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/sbw_mavic_extender-1.20.1-Forge-1.1.1.jar",
+                      "size":  33747,
+                      "sha256":  "e2068f3b01e2168ca226cf03cde32d0394f5b23c04d9d1fc3a0d56c35e855756",
+                      "url":  "files/sbw_mavic_extender-1.20.1-Forge-1.1.1.e2068f3b.jar"
+                  },
+                  {
+                      "path":  "mods/slimefun-forge-1.20.1-1.0.0-alpha.5.jar",
+                      "size":  2507083,
+                      "sha256":  "2c86e2a1dc7d83de578ed5a3231c3251f43a7c1aa2e1cd471b6d236e77399e32",
+                      "url":  "files/slimefun-forge-1.20.1-1.0.0-alpha.5.2c86e2a1.jar"
+                  },
+                  {
+                      "path":  "mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
+                      "size":  31691008,
+                      "sha256":  "6eece0df9c927bddee3bd373fe90a2bbcba7157e9408ee0f94d13e04dc638395",
+                      "url":  "https://cdn.modrinth.com/data/Cd3DYqzn/versions/LAITrju0/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar"
+                  },
+                  {
+                      "path":  "mods/tactix-3.0.0-alpha.34-client.jar",
+                      "size":  4116830,
+                      "sha256":  "24b2288cf50f653b12138e18e199fe13e8ca86b29238d432cefe6af9e3a8c6a0",
+                      "url":  "files/tactix-3.0.0-alpha.34-client.24b2288c.jar"
+                  },
+                  {
+                      "path":  "mods/tacz-1.20.1-1.1.8-hotfix.jar",
+                      "size":  57465167,
+                      "sha256":  "9ed8ada1283ed7a793a70cc1b51c4a340f367ce84707e1a7b8cf21ee3d288d77",
+                      "url":  "https://cdn.modrinth.com/data/SzzJttH8/versions/yOVIzIJR/tacz-1.20.1-1.1.8-hotfix.jar"
+                  },
+                  {
+                      "path":  "mods/towny-3.0.0-alpha.34-client.jar",
+                      "size":  326215,
+                      "sha256":  "a7b5d5ac76897261d6740bf598f539a7e062694adcde8b2ac7498d7765690b37",
+                      "url":  "files/towny-3.0.0-alpha.34-client.a7b5d5ac.jar"
+                  },
+                  {
+                      "path":  "mods/voicechat-forge-1.20.1-2.6.21.jar",
+                      "size":  4918879,
+                      "sha256":  "d752fc395f5485de6636faaf629599bf3c04c95077b017041ad0fe456b32833b",
+                      "url":  "https://cdn.modrinth.com/data/9eGKb6K1/versions/3FOFOFRt/voicechat-forge-1.20.1-2.6.21.jar"
+                  },
+                  {
+                      "path":  "tacz/tactix_skins.zip",
+                      "size":  30799531,
+                      "sha256":  "4ba027b402cc0a4ec77fc5853ac048e7500117fa70434969679684626ba2fedf",
+                      "url":  "files/tactix_skins.4ba027b4.zip"
+                  }
+              ]
+}
