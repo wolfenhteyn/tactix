@@ -5,8 +5,8 @@
     "skinsHash":  "b00d50e70c1037d9f4d17331c4bb312834e5ca989afe9bf3eafcc750bdb99d28",
     "version":  "3.0.0-alpha.34",
     "minecraft":  "1.20.1",
-    "forge":  "47.4.13",
-    "created":  "2026-12-29T00:48:25Z",
+    "forge":  "47.4.22",
+    "created":  "2026-12-29T13:06:22Z",
     "files":  [
                   {
                       "path":  "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
