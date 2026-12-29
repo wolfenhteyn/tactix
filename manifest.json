@@ -1,18 +1,36 @@
 {
     "format":  1,
-    "hash":  "00155a8c82a192d7578a0a1b597f72e81c04486335322462661d3a563743f4a1",
-    "modsHash":  "0cb23f81fd60b5cebf92357ba4796fb3e276b4e9575b9a151f6483998b164908",
+    "hash":  "bd9ede05e4efc34b2983d161a2c0a40b08c7a6414e2edea9aa4ac2d88934afba",
+    "modsHash":  "d2788ae75676b32afffe8f72bb9751cb6d8944882c89bfe9665acd4486758281",
     "skinsHash":  "b00d50e70c1037d9f4d17331c4bb312834e5ca989afe9bf3eafcc750bdb99d28",
     "version":  "3.0.0-alpha.34",
     "minecraft":  "1.20.1",
     "forge":  "47.4.13",
-    "created":  "2026-12-29T00:07:11Z",
+    "created":  "2026-12-29T00:48:25Z",
     "files":  [
+                  {
+                      "path":  "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+                      "size":  47428,
+                      "sha256":  "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+                      "url":  "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar"
+                  },
                   {
                       "path":  "mods/ashvehicle-1.20.1-4.6-8.9.jar",
                       "size":  18695193,
                       "sha256":  "8d2c84729e891c0f77620c7e38f11f36e5a423aa6d8c42e12839461ba30e9e7f",
                       "url":  "https://cdn.modrinth.com/data/j7CRHkQ6/versions/6aRMLtaH/ashvehicle-1.20.1-4.6-8.9.jar"
+                  },
+                  {
+                      "path":  "mods/BadOptimizations-3.0.3-1.20.1.jar",
+                      "size":  445225,
+                      "sha256":  "cef0e02763e7648dedfaf268b0bbb6036bfb4166be5330cb4320196ee0565156",
+                      "url":  "https://cdn.modrinth.com/data/g96Z4WVZ/versions/KqFhqAZ1/BadOptimizations-3.0.3-1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/create_6_0_8_backported_fixes-1.1.0.jar",
+                      "size":  6835,
+                      "sha256":  "e4834d5ed8462820281ef354a58e3cd4aad116694e8b885c7aa961bfe10180ea",
+                      "url":  "https://cdn.modrinth.com/data/Wnfo63gL/versions/9OnlwTg9/create_6_0_8_backported_fixes-1.1.0.jar"
                   },
                   {
                       "path":  "mods/create-1.20.1-6.0.8.jar",
@@ -21,10 +39,40 @@
                       "url":  "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
                   },
                   {
+                      "path":  "mods/createaddition-1.20.1-1.3.3.jar",
+                      "size":  1577313,
+                      "sha256":  "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db",
+                      "url":  "https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar"
+                  },
+                  {
                       "path":  "mods/curios-forge-5.14.1+1.20.1.jar",
                       "size":  398066,
                       "sha256":  "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
                       "url":  "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/DistantHorizons-3.5.0-1.20.1-fabric-forge.jar",
+                      "size":  29747257,
+                      "sha256":  "d8adb1a878accf5dee73e5b2c6899a98d1396f40e21f252d649a79d499546633",
+                      "url":  "https://cdn.modrinth.com/data/uCdwusMi/versions/RGAfD4UQ/DistantHorizons-3.5.0-1.20.1-fabric-forge.jar"
+                  },
+                  {
+                      "path":  "mods/embeddium-0.3.31+mc1.20.1.jar",
+                      "size":  1320675,
+                      "sha256":  "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+                      "url":  "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/entityculling-forge-1.12.3-mc1.20.1.jar",
+                      "size":  1532642,
+                      "sha256":  "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d",
+                      "url":  "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/FarmersDelight-1.20.1-1.3.4.jar",
+                      "size":  3311051,
+                      "sha256":  "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+                      "url":  "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar"
                   },
                   {
                       "path":  "mods/fcp-1.2.0.jar",
@@ -39,10 +87,22 @@
                       "url":  "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
                   },
                   {
+                      "path":  "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
+                      "size":  2397175,
+                      "sha256":  "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575",
+                      "url":  "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
+                  },
+                  {
                       "path":  "mods/geckolib-forge-1.20.1-4.8.4.jar",
                       "size":  1038209,
                       "sha256":  "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
                       "url":  "files/geckolib-forge-1.20.1-4.8.4.c04abba4.jar"
+                  },
+                  {
+                      "path":  "mods/handcrafted-forge-1.20.1-3.0.6.jar",
+                      "size":  7111059,
+                      "sha256":  "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79",
+                      "url":  "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar"
                   },
                   {
                       "path":  "mods/jei-1.20.1-forge-15.75.0.244.jar",
@@ -75,6 +135,42 @@
                       "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/Jwr2EwNV/mezz_config-1.20.1-forge-0.7.6.jar"
                   },
                   {
+                      "path":  "mods/modernfix-forge-5.29.2+mc1.20.1.jar",
+                      "size":  1047386,
+                      "sha256":  "78e05838e2949fdcf191ec79f62730e76cd5a1ad894f9169b5880272a15fdf25",
+                      "url":  "https://cdn.modrinth.com/data/nmDcB62a/versions/GFNpglP1/modernfix-forge-5.29.2%2Bmc1.20.1.jar"
+                  },
+                  {
+                      "path":  "mods/moonlight-1.20-2.16.41-forge.jar",
+                      "size":  1426999,
+                      "sha256":  "9e43ee22bd47bfc11a169eea68a643d79178bce4be333e602bbe6b0b34e3a8d1",
+                      "url":  "https://cdn.modrinth.com/data/twkfQtEc/versions/BNR06GEA/moonlight-1.20-2.16.41-forge.jar"
+                  },
+                  {
+                      "path":  "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+                      "size":  76237,
+                      "sha256":  "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+                      "url":  "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+                  },
+                  {
+                      "path":  "mods/oculus-mc1.20.1-1.8.0.jar",
+                      "size":  2851119,
+                      "sha256":  "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+                      "url":  "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+                  },
+                  {
+                      "path":  "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+                      "size":  181437,
+                      "sha256":  "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+                      "url":  "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar"
+                  },
+                  {
+                      "path":  "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+                      "size":  432753,
+                      "sha256":  "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+                      "url":  "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar"
+                  },
+                  {
                       "path":  "mods/sbw_ew_addon-1.1.1+1.20.1.jar",
                       "size":  1875699,
                       "sha256":  "a2256e28036beea119c9eaa38349963525432301dde1f03742fdaac5265b7d9f",
@@ -87,16 +183,40 @@
                       "url":  "files/sbw_mavic_extender-1.20.1-Forge-1.1.1.e2068f3b.jar"
                   },
                   {
+                      "path":  "mods/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
+                      "size":  2097005,
+                      "sha256":  "14649fd7be67f037227251b72cffa2b2e2c09f8a87b27e090615d7fa5f12c790",
+                      "url":  "https://cdn.modrinth.com/data/zV5r3pPn/versions/dLPnlqQ2/skinlayers3d-forge-1.12.0-mc1.20.1.jar"
+                  },
+                  {
                       "path":  "mods/slimefun-forge-1.20.1-1.0.0-alpha.5.jar",
                       "size":  2507083,
                       "sha256":  "2c86e2a1dc7d83de578ed5a3231c3251f43a7c1aa2e1cd471b6d236e77399e32",
                       "url":  "files/slimefun-forge-1.20.1-1.0.0-alpha.5.2c86e2a1.jar"
                   },
                   {
+                      "path":  "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+                      "size":  206984,
+                      "sha256":  "1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108",
+                      "url":  "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+                  },
+                  {
+                      "path":  "mods/SubtleEffects-forge-1.20.1-1.15.3.jar",
+                      "size":  3684277,
+                      "sha256":  "f5c041ea55730f530c04ac2e079b6bbe105533babfd986e32a7abedae971a559",
+                      "url":  "https://cdn.modrinth.com/data/4q8UOK1d/versions/XoK8RRXu/SubtleEffects-forge-1.20.1-1.15.3.jar"
+                  },
+                  {
                       "path":  "mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
                       "size":  31691008,
                       "sha256":  "6eece0df9c927bddee3bd373fe90a2bbcba7157e9408ee0f94d13e04dc638395",
                       "url":  "https://cdn.modrinth.com/data/Cd3DYqzn/versions/LAITrju0/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar"
+                  },
+                  {
+                      "path":  "mods/supplementaries-1.20-3.1.45-forge.jar",
+                      "size":  13687393,
+                      "sha256":  "120608f1a43a63701ba24f42f3d3fe2baa9e846b22d2483a5c5b3614c4e3bdca",
+                      "url":  "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar"
                   },
                   {
                       "path":  "mods/tactix-3.0.0-alpha.34-client.jar",
@@ -121,6 +241,18 @@
                       "size":  4918879,
                       "sha256":  "d752fc395f5485de6636faaf629599bf3c04c95077b017041ad0fe456b32833b",
                       "url":  "https://cdn.modrinth.com/data/9eGKb6K1/versions/3FOFOFRt/voicechat-forge-1.20.1-2.6.21.jar"
+                  },
+                  {
+                      "path":  "mods/YungsApi-1.20-Forge-4.0.6.jar",
+                      "size":  370524,
+                      "sha256":  "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+                      "url":  "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar"
+                  },
+                  {
+                      "path":  "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+                      "size":  792381,
+                      "sha256":  "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+                      "url":  "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
                   },
                   {
                       "path":  "tacz/tactix_skins.zip",
