@@ -1,12 +1,12 @@
 {
     "format":  1,
-    "hash":  "db3dfe96c19e526055dc8f9a87fa90a93e3a3e40e0599960f38d9430eae2cfdc",
-    "modsHash":  "4bcb4efc571ef5c75342f7f112f7d7cfdbe333b42fb4c0925885cf270290070f",
+    "hash":  "b3dad2c4f74c71f151d4b924849539194a0a5108cfc4f0723b8182438394bb01",
+    "modsHash":  "b0f40c36e9b5c55d9213ba6206381c76549d7c7537b3838ead6f5e149e9a1e1b",
     "skinsHash":  "b00d50e70c1037d9f4d17331c4bb312834e5ca989afe9bf3eafcc750bdb99d28",
     "version":  "3.0.0-alpha.35",
     "minecraft":  "1.20.1",
     "forge":  "47.4.22",
-    "created":  "2026-12-30T01:07:46Z",
+    "created":  "2026-12-30T16:12:19Z",
     "files":  [
                   {
                       "path":  "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
@@ -221,8 +221,8 @@
                   {
                       "path":  "mods/tactix-3.0.0-alpha.35-client.jar",
                       "size":  4119058,
-                      "sha256":  "4d7f07b02af9650a05925c66ff23120868905c21306fc8845162427c4581cb17",
-                      "url":  "files/tactix-3.0.0-alpha.35-client.4d7f07b0.jar"
+                      "sha256":  "ebde78cd66f568dfa84b1b2977c3ec3614a226a8fcbd5a9d487c6f169a97fdbd",
+                      "url":  "files/tactix-3.0.0-alpha.35-client.ebde78cd.jar"
                   },
                   {
                       "path":  "mods/tacz-1.20.1-1.1.8-hotfix.jar",
@@ -232,9 +232,9 @@
                   },
                   {
                       "path":  "mods/towny-3.0.0-alpha.35-client.jar",
-                      "size":  334472,
-                      "sha256":  "54e02e5d829e57a8357f3d51386b2e9aceb64c508b3c59189f69fef86815f79b",
-                      "url":  "files/towny-3.0.0-alpha.35-client.54e02e5d.jar"
+                      "size":  334526,
+                      "sha256":  "5129213443a02287cb71588c74fd80f75b711a6ee9d6750eefc7b8fb3f4611a2",
+                      "url":  "files/towny-3.0.0-alpha.35-client.51292134.jar"
                   },
                   {
                       "path":  "mods/voicechat-forge-1.20.1-2.6.21.jar",
